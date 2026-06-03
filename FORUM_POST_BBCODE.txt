@@ -1,0 +1,179 @@
+[CENTER][IMG]https://media.giphy.com/media/l3vRfhFD1mNXCDFDW/giphy.gif[/IMG][/CENTER]
+
+[CENTER][SIZE=6][COLOR=red][B]THT-AI — ANKA KUŞU[/B][/COLOR][/SIZE]
+[SIZE=4][COLOR=green][B]Türk Hack Team Bünyesinde Geliştirilen Terminal Yapay Zeka Asistanı[/B][/COLOR][/SIZE][/CENTER]
+
+[HR][/HR]
+
+Selam dostlar, ben @AltayHR, nasılsınız 🙂 Bugün sizlere şahane bir araç sunacağım 🇹🇷
+
+Uzun süredir terminalde çalışan, gerçek anlamda güçlü, Türk ruhlu bir yapay zeka asistanı geliştiriyordum. İşte karşınızda: [B][COLOR=red]THT-AI — ANKA KUŞU[/COLOR][/B]
+
+Bu araç Claude API üzerine kurulu, Termux'ta da PC'de de sorunsuz çalışıyor. İçinde ciddi özellikler var, lafı uzatmadan başlayalım.
+
+[HR][/HR]
+
+[CENTER][SIZE=5][COLOR=green][B]ARAÇ HAKKINDA[/B][/COLOR][/SIZE][/CENTER]
+
+[B][COLOR=red]THT-AI[/COLOR][/B], Türk Hack Team bünyesinde geliştirilmiş, tamamen terminal tabanlı bir yapay zeka asistanıdır. [COLOR=red][B]Claude API[/B][/COLOR] kullanarak sınırsız ve akıcı sohbetler sunuyor. Siber güvenlik, OSINT, yazılım geliştirme ve vatan sevgisi temalı kişiselleştirilmiş bir deneyim sunuyor.
+
+[COLOR=red][B]Kimliği:[/B][/COLOR] TÜRK HACK TEAM bünyesinde doğan ANKA KUŞU. Antropik değil, THT ruhu.
+
+[HR][/HR]
+
+[CENTER][SIZE=5][COLOR=green][B]ÖZELLİKLER[/B][/COLOR][/SIZE][/CENTER]
+
+[LIST]
+[*][COLOR=blue][B]Claude API Entegrasyonu[/B][/COLOR] — Gerçek zamanlı akış, sınırsız sohbet
+[*][COLOR=blue][B]Yazıcı Animasyonu[/B][/COLOR] — Cevaplar klavye ile yazılıyormuş gibi ekrana gelir
+[*][COLOR=red][B]Gece Modu[/B][/COLOR] — 21:00–05:00 Türkiye saati arası operasyonel/ciddi mod aktif
+[*][COLOR=blue][B]Cinsiyet Adaptasyonu[/B][/COLOR] — Erkek: direkt/kaba, Kadın: nazik/kibar ton
+[*][COLOR=red][B]OSINT Araçları[/B][/COLOR] — IP, Whois, DNS, Port tarama tek komutla
+[*][COLOR=blue][B]THT Haber Okuma[/B][/COLOR] — turkhackteam.org'dan anlık haber çekme
+[*][COLOR=red][B]Terminal Okuma[/B][/COLOR] — Terminali okur, hataları tespit eder, çözüm sunar
+[*][COLOR=blue][B]@Mention Sistemi[/B][/COLOR] — Herhangi bir terminalden @isim ile çağırma
+[*][COLOR=blue][B]20+ Dil Desteği[/B][/COLOR] — Türkçe başta olmak üzere küresel dil desteği
+[*][COLOR=red][B]Renk Kodlama[/B][/COLOR] — Kırmızı=kritik, Mavi=önemli, Yeşil=başlık
+[*][COLOR=blue][B]Kişiselleştirme[/B][/COLOR] — kisilestime.txt ile sınırsız özelleştirme
+[*][COLOR=blue][B]Sohbet Geçmişi[/B][/COLOR] — Bağlam hafıza sistemi (son 40 mesaj)
+[*][COLOR=red][B]RESET Komutu[/B][/COLOR] — Çift onaylı güvenli sıfırlama
+[*][COLOR=blue][B]Root Gerektirmez[/B][/COLOR] — Termux'ta sorunsuz çalışır
+[/LIST]
+
+[HR][/HR]
+
+[CENTER][SIZE=5][COLOR=green][B]KURULUM[/B][/COLOR][/SIZE][/CENTER]
+
+[B][COLOR=red]📱 Android Termux:[/COLOR][/B]
+
+[CODE]
+pkg update && pkg upgrade -y
+pkg install python -y
+cd THT_AI
+pip install -r requirements.txt
+python main.py
+[/CODE]
+
+[B][COLOR=blue]🐧 Linux / macOS:[/COLOR][/B]
+
+[CODE]
+pip3 install -r requirements.txt
+python3 main.py
+[/CODE]
+
+[B][COLOR=blue]🔑 API Anahtarı (Çevre değişkeni):[/COLOR][/B]
+
+[CODE]
+export ANTHROPIC_API_KEY="sk-ant-..."
+[/CODE]
+
+[COLOR=red][B]NOT:[/B][/COLOR] API anahtarını https://console.anthropic.com adresinden ücretsiz alabilirsiniz.
+
+[HR][/HR]
+
+[CENTER][SIZE=5][COLOR=green][B]KOMUTLAR[/B][/COLOR][/SIZE][/CENTER]
+
+[TABLE]
+[TR][TD][COLOR=red][B]/ip <adres>[/B][/COLOR][/TD][TD]IP adresi OSINT sorgusu[/TD][/TR]
+[TR][TD][COLOR=red][B]/whois <domain>[/B][/COLOR][/TD][TD]Domain Whois kaydı[/TD][/TR]
+[TR][TD][COLOR=blue][B]/dns <domain>[/B][/COLOR][/TD][TD]DNS kayıt sorgusu[/TD][/TR]
+[TR][TD][COLOR=blue][B]/port <host:port>[/B][/COLOR][/TD][TD]TCP port kontrolü[/TD][/TR]
+[TR][TD][COLOR=blue][B]/haber[/B][/COLOR][/TD][TD]THT forum haberlerini çek[/TD][/TR]
+[TR][TD][COLOR=red][B]/terminal[/B][/COLOR][/TD][TD]Terminali oku, hataları analiz et[/TD][/TR]
+[TR][TD][COLOR=blue][B]@isim <mesaj>[/B][/COLOR][/TD][TD]Herhangi yerden AI'yı çağır[/TD][/TR]
+[TR][TD][COLOR=red][B]/reset[/B][/COLOR][/TD][TD]Oturumu sıfırla (çift onay)[/TD][/TR]
+[TR][TD][COLOR=blue][B]/yardim[/B][/COLOR][/TD][TD]Yardım menüsü[/TD][/TR]
+[TR][TD][COLOR=blue][B]/cikis[/B][/COLOR][/TD][TD]Güvenli çıkış[/TD][/TR]
+[/TABLE]
+
+[HR][/HR]
+
+[CENTER][SIZE=5][COLOR=green][B]KİŞİSELLEŞTİRME[/B][/COLOR][/SIZE][/CENTER]
+
+[COLOR=blue][B]kisilestime.txt[/B][/COLOR] dosyasını düzenleyerek yapay zekanın davranışını tamamen özelleştirebilirsiniz:
+
+[CODE]
+EKSTRA_HİTAP: Aslan Yürekli, Bozkurt Kardeşim
+UZMANLIK_ALANLARI: Web Penetrasyon, Malware Analizi
+KİŞİSEL_TANIM: Bu kullanıcı deneyimli bir siber güvenlik araştırmacısıdır.
+[/CODE]
+
+[HR][/HR]
+
+[CENTER][SIZE=5][COLOR=green][B]İSİM SİSTEMİ[/B][/COLOR][/SIZE][/CENTER]
+
+[COLOR=blue]İlk başlatmada:[/COLOR]
+[LIST=1]
+[*]AI sana adını sorar
+[*]Sen AI'ya bir isim verirsin (örnek: ANKA, FENIKS, KURTHAN...)
+[*]AI o ismi sahiplenir ve tüm sohbet boyunca kullanır
+[*]Sen de kendi adınla "Ahmet Reis" şeklinde anılırsın
+[/LIST]
+
+[HR][/HR]
+
+[CENTER][SIZE=5][COLOR=green][B]TERMINAL OKUMA[/B][/COLOR][/SIZE][/CENTER]
+
+[COLOR=red][B]En güçlü özelliklerden biri:[/B][/COLOR] AI terminali okuyarak anlık hata tespiti yapabiliyor.
+
+[CODE]
+# Terminal çıktısını log dosyasına yönlendir
+sqlmap -u "http://site.com" 2>&1 | tee terminal_log.txt
+
+# Sonra AI'ya sor:
+@ANKA bu terminale bak, ne oldu?
+[/CODE]
+
+AI kendi başına okur, hataları tespit eder ve çözüm sunar. SQLmap bitti mi, hata mı verdi — sormana gerek kalmaz.
+
+[HR][/HR]
+
+[CENTER][SIZE=5][COLOR=green][B]GECE MODU[/B][/COLOR][/SIZE][/CENTER]
+
+[COLOR=red][B]Türkiye saatiyle 21:00–05:00 arası AI operasyonel moda girer:[/B][/COLOR]
+[LIST]
+[*]Daha ciddi ve keskin yanıtlar
+[*][GECE OPS] etiketi görünür
+[*]Gereksiz sohbet azalır, direktif artar
+[/LIST]
+
+[HR][/HR]
+
+[CENTER][SIZE=5][COLOR=green][B]BAĞIMLILIKLAR (TERMUX UYUMLU)[/B][/COLOR][/SIZE][/CENTER]
+
+[CODE]
+anthropic>=0.25.0      # Claude API
+colorama>=0.4.6        # Terminal renkleri
+requests>=2.31.0       # HTTP istekleri
+rich>=13.7.0           # Gelişmiş çıktı
+pytz>=2024.1           # Zaman dilimi
+beautifulsoup4>=4.12.3 # HTML parse
+[/CODE]
+
+[COLOR=green][B]Kivy yok. tkinter yok. auth paketi yok. Termux'ta sorunsuz çalışır.[/B][/COLOR]
+
+[HR][/HR]
+
+[CENTER][SIZE=5][COLOR=green][B]SAYGIYA SAYGIYA...[/B][/COLOR][/SIZE][/CENTER]
+
+[CENTER][COLOR=red][B]B0YNER | SALDIRGAN | VETRAN7 | ZORROKİN | ARCHİEN[/B][/COLOR]
+[COLOR=yellow]Büyüklerimize saygı ve selam olsun. 🇹🇷🦅[/COLOR][/CENTER]
+
+[HR][/HR]
+
+[CENTER][SIZE=5][COLOR=red][B]⚠ YASAL UYARI / DISCLAIMER[/B][/COLOR][/SIZE][/CENTER]
+
+[COLOR=red][B]Bu araç yalnızca eğitim ve meşru siber güvenlik araştırmaları için geliştirilmiştir.[/B][/COLOR]
+
+[B]İlgili Türk Ceza Kanunu Maddeleri:[/B]
+
+[LIST]
+[*][COLOR=red][B]TCK Madde 243:[/B][/COLOR] Bilişim sistemine izinsiz girme — 1 ila 3 yıl hapis
+[*][COLOR=red][B]TCK Madde 244:[/B][/COLOR] Sistemi engelleme, bozma, verileri yok etme — 1 ila 5 yıl hapis
+[*][COLOR=red][B]TCK Madde 245:[/B][/COLOR] Banka/kredi kartı bilgilerini ele geçirme — 3 ila 7 yıl hapis
+[/LIST]
+
+[COLOR=blue]Bu aracı izinsiz sistemlere karşı kullanmak suçtur. Geliştirici hiçbir kötüye kullanımdan sorumlu tutulamaz. Tüm sorumluluk kullanıcıya aittir.[/COLOR]
+
+[CENTER][COLOR=red][B]Ne Mutlu Türküm Diyene 🇹🇷[/B][/COLOR]
+[URL=https://www.turkhackteam.org][COLOR=red][B]🌐 www.turkhackteam.org[/B][/COLOR][/URL][/CENTER]

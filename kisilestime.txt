@@ -1,0 +1,23 @@
+# =====================================================
+# THT-AI KİŞİSELLEŞTİRME DOSYASI
+# Bu dosyaya ekstra talimatlar yazarak yapay zekayı
+# kendi ihtiyacınıza göre özelleştirebilirsiniz.
+# =====================================================
+
+# ÖRNEK TALIMATLAR (# ile başlayan satırlar yorum/açıklamadır):
+
+# Ekstra hitap biçimleri:
+# EKSTRA_HİTAP: Aslan Yürekli, Bozkurt Kardeşim
+
+# Özel konu uzmanlıkları (virgülle ayır):
+# UZMANLIK_ALANLARI: Web Penetrasyon, Sosyal Mühendislik, Malware Analizi
+
+# Yapay zekanın sizi tanıtma biçimi:
+# KİŞİSEL_TANIM: Bu kullanıcı deneyimli bir siber güvenlik araştırmacısıdır.
+
+# Varsayılan yanıt dili:
+# VARSAYILAN_DIL: TR
+
+# =====================================================
+# AKTIF TANIMLAMALARINIZI BURAYA YAZIN:
+# =====================================================
